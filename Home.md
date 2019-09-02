@@ -34,3 +34,15 @@ Helpful links:
 - Ethash validation in Solidity: https://github.com/SmartPool/contracts
 - Ethash validation in Near: https://github.com/nearprotocol/near-runtime-ts/blob/a2daf139b7d3ccf29730cfee76fbd27c25e9db38/apidoc/modules/_near_.md#check_ethash
 - RLP Decoding in Solidity: https://github.com/hamdiallam/Solidity-RLP
+
+# Roadmap
+
+- [ ] Build Near Light Client in Solidity
+  - [ ] Parse Near blocks and transactions/logs
+  - [ ] Group Near blocks into Merkle Trees per epoch
+  - [ ] Verify Near validators signatures
+  - [ ] Verify Near transaction originators signatures
+
+- [ ] Build Ethereum Light Client in Near TypeScript
+  - [ ] Parse Ethereum blocks and transactions/logs (RLP)
+  - [ ] Verify Ethereum transaction originators signatures
