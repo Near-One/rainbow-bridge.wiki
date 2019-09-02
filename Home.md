@@ -20,6 +20,11 @@ The Bridge base projects:
 
 Ethereum smart contract should be Near Light Client
 
+Helpful links:
+
+- Precompiled contract for Ed25519 signature verification: https://github.com/ethereum/EIPs/blob/master/EIPS/eip-665.md
+- Ed25519 signature verification in Solidity (1.2M+ gas each ecmul): https://github.com/javgh/ed25519-solidity
+
 # Near Bridge smart contracts
 
 Near smart contract should be Ethereum Light Client
