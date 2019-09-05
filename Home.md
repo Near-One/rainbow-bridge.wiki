@@ -20,6 +20,8 @@ The Bridge base projects:
 
 Ethereum smart contract should be Near Light Client
 
+Described necessary data structures at this page: https://github.com/nearprotocol/bridge/wiki/Data-Structures
+
 Helpful links:
 
 - Precompiled contract for Ed25519 signature verification: https://github.com/ethereum/EIPs/blob/master/EIPS/eip-665.md
