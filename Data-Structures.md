@@ -8,6 +8,12 @@ pub type Gas = u64;
 pub type Nonce = u64;
 pub type Balance = u128;
 pub type AccountId = String;
+```
+
+Crypto:
+https://github.com/nearprotocol/nearcore/blob/master/core/crypto/src/signature.rs
+
+```rust
 pub struct CryptoHash(pub [u8; 32]); // Sha256 digest
 pub struct MerkleHash(pub CryptoHash);
 pub struct EpochId(pub CryptoHash);
