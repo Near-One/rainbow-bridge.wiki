@@ -1,6 +1,6 @@
 Welcome to the **Near <> Ethereum** Bridge wiki!
 
-Initial Bridge discussion started here: https://github.com/nearprotocol/bridge/wiki/Data-Structures
+Initial Bridge discussion started here: https://github.com/nearprotocol/nearcore/issues/942
 
 # Architecture
 
