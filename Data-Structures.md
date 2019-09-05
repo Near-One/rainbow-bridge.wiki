@@ -1,6 +1,6 @@
 # NearProtocol data structures
 
-Primitives:
+## Primitives:
 https://github.com/nearprotocol/nearcore/blob/master/core/primitives/src/types.rs
 
 ```rust
@@ -10,7 +10,7 @@ pub type Balance = u128;
 pub type AccountId = String;
 ```
 
-Crypto:
+## Crypto:
 https://github.com/nearprotocol/nearcore/blob/master/core/crypto/src/signature.rs
 
 ```rust
@@ -29,7 +29,7 @@ pub enum Signature {
 }
 ```
 
-Block header:
+## Block header:
 https://github.com/nearprotocol/nearcore/blob/master/core/primitives/src/block.rs
 
 ```rust
@@ -63,7 +63,7 @@ pub struct BlockHeader {
 }
 ```
 
-Transaction:
+## Transaction:
 https://github.com/nearprotocol/nearcore/blob/master/core/primitives/src/transaction.rs
 
 ```rust
