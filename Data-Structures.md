@@ -173,3 +173,31 @@ pub struct TransactionLog {
     pub result: TransactionResult,
 }
 ```
+
+## Final transaction result views
+
+```rust
+pub enum FinalTransactionStatus {
+    Unknown,
+    Started,
+    Failed,
+    Completed,
+}
+
+pub struct TransactionResultView {
+    pub status: TransactionStatus,
+    pub logs: Vec<LogEntry>,
+    pub receipts: Vec<CryptoHashView>,
+    pub result: Option<String>,
+}
+
+pub struct TransactionLogView {
+    pub hash: CryptoHashView,
+    pub result: TransactionResultView,
+}
+
+pub struct FinalTransactionResult {
+    pub status: FinalTransactionStatus,        /// Status of the whole transaction and it's receipts.
+    pub transactions: Vec<TransactionLogView>, /// Transaction results.
+}
+```
