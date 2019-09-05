@@ -8,11 +8,19 @@ pub type Gas = u64;
 pub type Nonce = u64;
 pub type Balance = u128;
 pub type AccountId = String;
-pub struct PublicKey(pub [u8; 32]);
-pub struct Signature(pub [u8; 64]);
 pub struct CryptoHash(pub [u8; 32]); // Sha256 digest
 pub struct MerkleHash(pub CryptoHash);
 pub struct EpochId(pub CryptoHash);
+
+pub enum PublicKey {
+    ED25519(sodiumoxide::crypto::sign::ed25519::PublicKey), // [u8; 32]
+    SECP256K1(Secp256K1PublicKey),                          // [u8; 64]
+}
+
+pub enum Signature {
+    ED25519(sodiumoxide::crypto::sign::ed25519::Signature), // [u8; 64]
+    SECP256K1(Secp2561KSignature),                          // [u8; 65]
+}
 ```
 
 Block header:
