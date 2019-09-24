@@ -2,6 +2,11 @@ Welcome to the **Near <> Ethereum** Bridge wiki!
 
 Initial Bridge discussion started here: https://github.com/nearprotocol/nearcore/issues/942
 
+# What to read:
+
+- https://medium.com/@loiluu/peacerelay-connecting-the-many-ethereum-blockchains-22605c300ad3
+- https://blog.gridplus.io/efficiently-bridging-evm-blockchains-8421504e9ced
+
 # Architecture
 
 The Bridge should be presented by smart contract based light clients and arbitrary trustless actors who wish to forward necessary data between Near and Ethereum blockchains.
