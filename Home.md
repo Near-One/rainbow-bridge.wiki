@@ -27,7 +27,7 @@ Ethereum smart contract should be Near Light Client
 
 Described necessary data structures at this page: https://github.com/nearprotocol/bridge/wiki/Data-Structures
 
-Helpful links:
+### Helpful links:
 
 - Precompiled contract for Ed25519 signature verification: https://github.com/ethereum/EIPs/blob/master/EIPS/eip-665.md
 - Ed25519 signature verification in Solidity (1.2M+ gas each ecmul): https://github.com/javgh/ed25519-solidity
@@ -36,12 +36,12 @@ Helpful links:
 
 Near smart contract should be Ethereum Light Client
 
-Helpful links:
+### Helpful links:
 - Ethereum Light Client https://github.com/ethereum/wiki/wiki/Light-client-protocol
 - Ethash validation in Near: https://github.com/nearprotocol/near-runtime-ts/blob/a2daf139b7d3ccf29730cfee76fbd27c25e9db38/apidoc/modules/_near_.md#check_ethash
 - RLP Decoding in Solidity: https://github.com/hamdiallam/Solidity-RLP
 
-ETHASH implementations:
+### ETHASH implementations:
 - Wiki: https://github.com/ethereum/wiki/wiki/Ethash
 - SmartPool by Kyber (Solidity): https://github.com/SmartPool/contracts/blob/master/Testpool.sol#L400
 - Parity (Rust): https://github.com/paritytech/parity-ethereum/blob/master/ethash/src/compute.rs#L164
