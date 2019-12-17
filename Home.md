@@ -43,6 +43,6 @@ Near smart contract should be Ethereum Light Client
 
 ### ETHASH implementations:
 - Wiki: https://github.com/ethereum/wiki/wiki/Ethash
-- SmartPool by Kyber (Solidity): https://github.com/SmartPool/contracts/blob/master/Testpool.sol#L400
+- SmartPool by Kyber (Solidity): https://github.com/SmartPool/contracts/blob/develop/contracts/Ethash.sol#L460
 - Parity (Rust): https://github.com/paritytech/parity-ethereum/blob/master/ethash/src/compute.rs#L164
 - Waterloo Bridge by Kyber (C++): https://github.com/KyberNetwork/bridge_eos_smart_contracts/blob/master/contracts/Bridge/Bridge.cpp#L63
